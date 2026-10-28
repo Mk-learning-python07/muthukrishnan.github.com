@@ -66,8 +66,9 @@ permalink: /apps/
       <div class="project-icon"><i class="fas fa-wave-square"></i></div>
       <div class="project-title">Dynamic Column Breakthrough</div>
     </div>
-    <p class="project-desc">Two-component non-isothermal adsorption breakthrough simulator. Runs locally, no account, no telemetry.</p>
+    <p class="project-desc">Two-component non-isothermal adsorption dynamic column breakthrough simulator. Runs locally, no account, no telemetry.</p>
     <div class="project-tags">
+      <span class="badge">Dynamic Column Breakthrough</span>
       <span class="badge">Adsorption</span>
       <span class="badge">Simulation</span>
       <span class="badge">Python</span>
