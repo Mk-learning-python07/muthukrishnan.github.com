@@ -66,15 +66,18 @@ permalink: /apps/
       <div class="project-icon"><i class="fas fa-wave-square"></i></div>
       <div class="project-title">Dynamic Column Breakthrough</div>
     </div>
-    <p class="project-desc">Two-component non-isothermal adsorption dynamic column breakthrough simulator. Runs locally, no account, no telemetry.</p>
+    <p class="project-desc">Two-component, non-isothermal adsorption breakthrough simulator. Runs in your browser - nothing to install, nothing uploaded - or as a desktop app for Windows and Linux. Open source (MIT).</p>
     <div class="project-tags">
-      <span class="badge">Dynamic Column Breakthrough</span>
       <span class="badge">Adsorption</span>
       <span class="badge">Simulation</span>
+      <span class="badge">C / WebAssembly</span>
       <span class="badge">Python</span>
     </div>
+    <a href="https://mk-learning-python07.github.io/dynamic-column-breakthrough/" class="project-link" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Open App
+    </a>
     <a href="https://github.com/Mk-learning-python07/dynamic-column-breakthrough" class="project-link" target="_blank" rel="noopener noreferrer">
-      <i class="fab fa-github" aria-hidden="true"></i> View on GitHub
+      <i class="fab fa-github" aria-hidden="true"></i> Code &amp; downloads
     </a>
   </div>
 
