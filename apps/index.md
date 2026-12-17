@@ -69,6 +69,7 @@ permalink: /apps/
     <p class="project-desc">Two-component, non-isothermal adsorption breakthrough simulator. Runs in your browser - nothing to install, nothing uploaded - or as a desktop app for Windows and Linux. Open source (MIT).</p>
     <div class="project-tags">
       <span class="badge">Adsorption</span>
+      <span class="badge">Dynamic Column Breakthrough</span>
       <span class="badge">Simulation</span>
       <span class="badge">C / WebAssembly</span>
       <span class="badge">Python</span>
