@@ -109,5 +109,5 @@ permalink: /professional-experience/
 </div>
 
 <div class="btn-row">
-  <a href="{{ site.baseurl }}/Files/MA_Resume_Apr2026.pdf" class="btn"><i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download Resume</a>
+  <a href="{{ site.baseurl }}/contact/" class="btn"><i class="fas fa-envelope" aria-hidden="true"></i> Request my résumé</a>
 </div>

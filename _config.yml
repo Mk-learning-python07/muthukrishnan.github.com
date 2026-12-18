@@ -58,7 +58,7 @@ plugins:
 #   - vendor/gems/
 #   - vendor/ruby/
 
-# Keep files under Files/ (resume PDF, logos, photos) out of sitemap.xml; they stay linked and downloadable.
+# Keep files under Files/ (logos, photos) out of sitemap.xml.
 defaults:
   - scope:
       path: "Files"

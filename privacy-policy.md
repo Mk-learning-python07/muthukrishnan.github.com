@@ -13,7 +13,7 @@ I use Google Analytics 4 to understand how visitors use this site. Google Analyt
 
 1. **Page views** and how long a page stays open.
 2. **Scrolls**: how far you scroll on each page.
-3. **Clicks on links to other sites** and **file downloads** (for example, my résumé).
+3. **Clicks on links to other sites** and **file downloads**.
 4. **Device and browser** type, screen size and language.
 5. **Approximate location** (city or region), worked out from your IP address. Google Analytics 4 does not log or store IP addresses.
 
