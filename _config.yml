@@ -31,6 +31,9 @@ lang: en-US
 
 # Build settings
 theme: jekyll-theme-cayman
+ga_measurement_id: G-QEPCGSFX9V
+# Paste the content="..." value from Google Search Console (HTML tag method) between the quotes:
+google_site_verification: ""
 plugins:
   - jekyll-feed
   - jekyll-sitemap
@@ -54,3 +57,10 @@ plugins:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Keep files under Files/ (resume PDF, logos, photos) out of sitemap.xml; they stay linked and downloadable.
+defaults:
+  - scope:
+      path: "Files"
+    values:
+      sitemap: false

@@ -13,6 +13,7 @@
   <meta property="og:url"         content="{{ page.url | absolute_url }}">
   <meta property="og:image"       content="{{ '/Files/Logo.jpeg' | absolute_url }}">
   <link rel="icon" href="{{ '/Files/Logo.jpeg' | relative_url }}" type="image/jpeg">
+  {% if site.google_site_verification and site.google_site_verification != "" %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
   <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
 
   <!-- Set theme before paint - avoids flash of wrong theme -->
@@ -27,13 +28,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,400&display=swap" rel="stylesheet">
-  <!-- SRI hash: run this on your machine and paste the output into integrity="sha384-HASH":
-       curl -s https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css | openssl dgst -sha384 -binary | openssl base64 -A -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEPCGSFX9V"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QEPCGSFX9V');</script>
+  {% if site.ga_measurement_id and site.ga_measurement_id != "" %}
+  <script>
+    (function(){
+      var n=navigator, w=window;
+      if (n.doNotTrack==='1' || w.doNotTrack==='1' || n.msDoNotTrack==='1' || n.globalPrivacyControl===true) return;
+      var s=document.createElement('script'); s.async=true;
+      s.src='https://www.googletagmanager.com/gtag/js?id={{ site.ga_measurement_id }}';
+      document.head.appendChild(s);
+      w.dataLayer=w.dataLayer||[]; w.gtag=function(){w.dataLayer.push(arguments);};
+      w.gtag('js', new Date()); w.gtag('config', '{{ site.ga_measurement_id }}');
+    })();
+  </script>
+  {% endif %}
 </head>
 
 <body>
