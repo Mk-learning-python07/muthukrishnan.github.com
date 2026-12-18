@@ -46,6 +46,20 @@ plugins:
 # Excluded items can be processed by explicitly listing the directories or
 # their entries' file path in the `include:` list.
 #
+# Repository files that should not be published as part of the site.
+# (Setting exclude replaces Jekyll's defaults, so they are repeated here.)
+exclude:
+  - README.md
+  - LICENSE
+  - add-sri.sh
+  - Gemfile
+  - Gemfile.lock
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - node_modules/
+  - vendor/
+# Former commented-out example:
 # exclude:
 #   - .sass-cache/
 #   - .jekyll-cache/
