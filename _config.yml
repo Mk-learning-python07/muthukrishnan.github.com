@@ -33,7 +33,7 @@ lang: en-US
 theme: jekyll-theme-cayman
 ga_measurement_id: G-QEPCGSFX9V
 # Paste the content="..." value from Google Search Console (HTML tag method) between the quotes:
-google_site_verification: ""
+google_site_verification: "V6aFcPspMl7N7LD5Wmy2d4EaHauA1tAI37r4np8UejI"
 plugins:
   - jekyll-feed
   - jekyll-sitemap
